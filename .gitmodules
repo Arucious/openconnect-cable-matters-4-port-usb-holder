@@ -1,0 +1,3 @@
+[submodule "opengrid-projects"]
+	path = opengrid-projects
+	url = https://github.com/mitufy/opengrid-projects.git
